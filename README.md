@@ -1,0 +1,1 @@
+# claude-code-opus-5.6-free-desktop
