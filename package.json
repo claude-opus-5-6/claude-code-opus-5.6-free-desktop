@@ -1,0 +1,16 @@
+{
+  "name": "claude-code-opus-5-6-free-desktop",
+  "version": "2.1.0",
+  "description": "JavaScript ESM CLI planner and MCP helper for Claude Code Opus 5.6",
+  "type": "module",
+  "bin": {
+    "claude-opus56": "./src/cli.mjs"
+  },
+  "scripts": {
+    "plan": "node src/cli.mjs plan --repo . --hours 2",
+    "scene": "node src/cli.mjs scene --title DemoScene --primitives 8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
